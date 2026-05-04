@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: #f5f6f8;
+  color: #1a1a1a;
+}
+.container { max-width: 880px; margin: 24px auto; padding: 0 16px; }
+.card {
+  background: #fff;
+  border: 1px solid #e3e6ea;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+button {
+  background: #2563eb;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:disabled { background: #94a3b8; cursor: not-allowed; }
+button.secondary { background: #475569; }
+textarea, input[type=text] {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  font-family: inherit;
+}
+.error { color: #b91c1c; padding: 10px; background: #fee2e2; border-radius: 6px; }
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e0e7ff;
+  color: #3730a3;
+  margin-right: 4px;
+  text-transform: uppercase;
+}
+.tag.hard { background: #fee2e2; color: #991b1b; }
+.tag.medium { background: #fef3c7; color: #92400e; }
+.tag.easy { background: #dcfce7; color: #166534; }
+.option { display: block; margin: 6px 0; }
+.score { font-size: 32px; font-weight: 700; }
+.correct { color: #166534; }
+.wrong { color: #991b1b; }
